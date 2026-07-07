@@ -1,0 +1,401 @@
+original_file_name,generated_file_name,prompt
+ISIC_0000099.png,synthetic_ISIC_0000099.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 4 concave part(s) on the outline; the lesion fills 0.979 of its convex hull.
+C: Color — 4 color(s) detected: dark brown, light brown, red, orange.
+D: Diameter — bounding box 289.7 x 266.4 px (no ruler scale available)."
+ISIC_0000107.png,synthetic_ISIC_0000107.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 11 concave part(s) on the outline; the lesion fills 0.784 of its convex hull.
+C: Color — 2 color(s) detected: dark brown, light brown.
+D: Diameter — bounding box 315.2 x 460.8 px (no ruler scale available)."
+ISIC_0000111.png,synthetic_ISIC_0000111.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 6 concave part(s) on the outline; the lesion fills 0.951 of its convex hull.
+C: Color — 4 color(s) detected: dark brown, light brown, red, orange.
+D: Diameter — bounding box 498.0 x 341.7 px (no ruler scale available)."
+ISIC_0000115.png,synthetic_ISIC_0000115.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 4 concave part(s) on the outline; the lesion fills 0.950 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, orange.
+D: Diameter — bounding box 333.7 x 146.2 px (no ruler scale available)."
+ISIC_0000160.png,synthetic_ISIC_0000160.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 7 concave part(s) on the outline; the lesion fills 0.962 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, orange.
+D: Diameter — bounding box 397.0 x 551.9 px (no ruler scale available)."
+ISIC_0000202.png,synthetic_ISIC_0000202.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 10 concave part(s) on the outline; the lesion fills 0.940 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, orange.
+D: Diameter — bounding box 449.1 x 457.0 px (no ruler scale available)."
+ISIC_0000207.png,synthetic_ISIC_0000207.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 3 concave part(s) on the outline; the lesion fills 0.985 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, orange.
+D: Diameter — bounding box 498.0 x 492.0 px (18.4 x 18.2 mm)."
+ISIC_0000215.png,synthetic_ISIC_0000215.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 8 concave part(s) on the outline; the lesion fills 0.957 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, orange.
+D: Diameter — bounding box 472.0 x 436.0 px (no ruler scale available)."
+ISIC_0000223.png,synthetic_ISIC_0000223.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 7 concave part(s) on the outline; the lesion fills 0.949 of its convex hull.
+C: Color — 2 color(s) detected: dark brown, light brown.
+D: Diameter — bounding box 424.0 x 381.2 px (no ruler scale available)."
+ISIC_0000230.png,synthetic_ISIC_0000230.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 10 concave part(s) on the outline; the lesion fills 0.954 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, red.
+D: Diameter — bounding box 468.3 x 419.5 px (no ruler scale available)."
+ISIC_0000233.png,synthetic_ISIC_0000233.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 4 concave part(s) on the outline; the lesion fills 0.977 of its convex hull.
+C: Color — 4 color(s) detected: dark brown, light brown, red, orange.
+D: Diameter — bounding box 449.3 x 478.6 px (6.5 x 6.9 mm)."
+ISIC_0000259.png,synthetic_ISIC_0000259.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 6 concave part(s) on the outline; the lesion fills 0.973 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 498.2 x 476.2 px (no ruler scale available)."
+ISIC_0000284.png,synthetic_ISIC_0000284.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 10 concave part(s) on the outline; the lesion fills 0.947 of its convex hull.
+C: Color — 5 color(s) detected: blue, dark brown, light brown, red, white.
+D: Diameter — bounding box 327.6 x 405.1 px (no ruler scale available)."
+ISIC_0000288.png,synthetic_ISIC_0000288.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 9 concave part(s) on the outline; the lesion fills 0.936 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, orange.
+D: Diameter — bounding box 488.5 x 473.7 px (no ruler scale available)."
+ISIC_0000293.png,synthetic_ISIC_0000293.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 9 concave part(s) on the outline; the lesion fills 0.863 of its convex hull.
+C: Color — 4 color(s) detected: dark brown, light brown, red, orange.
+D: Diameter — bounding box 506.8 x 391.4 px (no ruler scale available)."
+ISIC_0000294.png,synthetic_ISIC_0000294.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 6 concave part(s) on the outline; the lesion fills 0.940 of its convex hull.
+C: Color — 2 color(s) detected: light brown, orange.
+D: Diameter — bounding box 440.9 x 380.2 px (no ruler scale available)."
+ISIC_0000298.png,synthetic_ISIC_0000298.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 3 concave part(s) on the outline; the lesion fills 0.974 of its convex hull.
+C: Color — 4 color(s) detected: blue, light brown, red, white.
+D: Diameter — bounding box 179.6 x 199.8 px (no ruler scale available)."
+ISIC_0000299.png,synthetic_ISIC_0000299.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 11 concave part(s) on the outline; the lesion fills 0.954 of its convex hull.
+C: Color — 5 color(s) detected: blue, dark brown, light brown, red, white.
+D: Diameter — bounding box 392.1 x 450.7 px (no ruler scale available)."
+ISIC_0000301.png,synthetic_ISIC_0000301.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 3 concave part(s) on the outline; the lesion fills 0.973 of its convex hull.
+C: Color — 4 color(s) detected: blue, dark brown, light brown, red.
+D: Diameter — bounding box 496.0 x 481.0 px (no ruler scale available)."
+ISIC_0000302.png,synthetic_ISIC_0000302.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 6 concave part(s) on the outline; the lesion fills 0.899 of its convex hull.
+C: Color — 5 color(s) detected: blue, dark brown, light brown, red, white.
+D: Diameter — bounding box 431.8 x 495.8 px (no ruler scale available)."
+ISIC_0000303.png,synthetic_ISIC_0000303.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 4 concave part(s) on the outline; the lesion fills 0.962 of its convex hull.
+C: Color — 5 color(s) detected: blue, dark brown, light brown, red, white.
+D: Diameter — bounding box 475.0 x 491.0 px (no ruler scale available)."
+ISIC_0000307.png,synthetic_ISIC_0000307.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 6 concave part(s) on the outline; the lesion fills 0.967 of its convex hull.
+C: Color — 4 color(s) detected: dark brown, light brown, red, orange.
+D: Diameter — bounding box 487.0 x 437.3 px (no ruler scale available)."
+ISIC_0000309.png,synthetic_ISIC_0000309.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 1 concave part(s) on the outline; the lesion fills 0.980 of its convex hull.
+C: Color — 5 color(s) detected: blue, dark brown, light brown, red, white.
+D: Diameter — bounding box 497.0 x 497.0 px (no ruler scale available)."
+ISIC_0000310.png,synthetic_ISIC_0000310.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 2 concave part(s) on the outline; the lesion fills 0.975 of its convex hull.
+C: Color — 4 color(s) detected: blue, dark brown, light brown, red.
+D: Diameter — bounding box 408.1 x 513.7 px (no ruler scale available)."
+ISIC_0000312.png,synthetic_ISIC_0000312.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 0 concave part(s) on the outline; the lesion fills 0.990 of its convex hull.
+C: Color — 3 color(s) detected: blue, light brown, white.
+D: Diameter — bounding box 497.0 x 489.0 px (no ruler scale available)."
+ISIC_0000389.png,synthetic_ISIC_0000389.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 8 concave part(s) on the outline; the lesion fills 0.936 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 496.0 x 405.0 px (no ruler scale available)."
+ISIC_0000400.png,synthetic_ISIC_0000400.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 7 concave part(s) on the outline; the lesion fills 0.895 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 490.6 x 383.0 px (6.0 x 4.7 mm)."
+ISIC_0000401.png,synthetic_ISIC_0000401.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 9 concave part(s) on the outline; the lesion fills 0.962 of its convex hull.
+C: Color — 4 color(s) detected: dark brown, light brown, red, white.
+D: Diameter — bounding box 497.0 x 438.0 px (no ruler scale available)."
+ISIC_0000402.png,synthetic_ISIC_0000402.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 7 concave part(s) on the outline; the lesion fills 0.890 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, white.
+D: Diameter — bounding box 496.5 x 498.2 px (no ruler scale available)."
+ISIC_0000408.png,synthetic_ISIC_0000408.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 9 concave part(s) on the outline; the lesion fills 0.955 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, orange.
+D: Diameter — bounding box 489.8 x 408.1 px (no ruler scale available)."
+ISIC_0000415.png,synthetic_ISIC_0000415.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 10 concave part(s) on the outline; the lesion fills 0.902 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 451.4 x 375.0 px (47.5 x 39.5 mm)."
+ISIC_0000417.png,synthetic_ISIC_0000417.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 11 concave part(s) on the outline; the lesion fills 0.940 of its convex hull.
+C: Color — 4 color(s) detected: dark brown, light brown, red, white.
+D: Diameter — bounding box 438.8 x 429.2 px (no ruler scale available)."
+ISIC_0000426.png,synthetic_ISIC_0000426.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 7 concave part(s) on the outline; the lesion fills 0.922 of its convex hull.
+C: Color — 2 color(s) detected: dark brown, light brown.
+D: Diameter — bounding box 538.0 x 297.6 px (no ruler scale available)."
+ISIC_0000433.png,synthetic_ISIC_0000433.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 6 concave part(s) on the outline; the lesion fills 0.946 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, orange.
+D: Diameter — bounding box 288.2 x 456.1 px (no ruler scale available)."
+ISIC_0000440.png,synthetic_ISIC_0000440.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 11 concave part(s) on the outline; the lesion fills 0.948 of its convex hull.
+C: Color — 4 color(s) detected: dark brown, light brown, white, orange.
+D: Diameter — bounding box 341.4 x 359.9 px (11.6 x 12.2 mm)."
+ISIC_0000450.png,synthetic_ISIC_0000450.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 8 concave part(s) on the outline; the lesion fills 0.892 of its convex hull.
+C: Color — 3 color(s) detected: light brown, white, orange.
+D: Diameter — bounding box 392.7 x 493.4 px (no ruler scale available)."
+ISIC_0000459.png,synthetic_ISIC_0000459.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 10 concave part(s) on the outline; the lesion fills 0.935 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 385.7 x 272.0 px (no ruler scale available)."
+ISIC_0000460.png,synthetic_ISIC_0000460.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 4 concave part(s) on the outline; the lesion fills 0.965 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, orange.
+D: Diameter — bounding box 297.4 x 177.4 px (no ruler scale available)."
+ISIC_0000462.png,synthetic_ISIC_0000462.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 8 concave part(s) on the outline; the lesion fills 0.918 of its convex hull.
+C: Color — 3 color(s) detected: light brown, red, white.
+D: Diameter — bounding box 405.1 x 308.0 px (11.6 x 8.8 mm)."
+ISIC_0000464.png,synthetic_ISIC_0000464.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 4 concave part(s) on the outline; the lesion fills 0.944 of its convex hull.
+C: Color — 4 color(s) detected: dark brown, light brown, red, orange.
+D: Diameter — bounding box 512.4 x 359.0 px (no ruler scale available)."
+ISIC_0000476.png,synthetic_ISIC_0000476.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 3 concave part(s) on the outline; the lesion fills 0.855 of its convex hull.
+C: Color — 4 color(s) detected: dark brown, light brown, red, orange.
+D: Diameter — bounding box 545.5 x 200.5 px (no ruler scale available)."
+ISIC_0000481.png,synthetic_ISIC_0000481.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 6 concave part(s) on the outline; the lesion fills 0.910 of its convex hull.
+C: Color — 5 color(s) detected: dark brown, light brown, red, white, orange.
+D: Diameter — bounding box 496.8 x 395.9 px (no ruler scale available)."
+ISIC_0000484.png,synthetic_ISIC_0000484.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 6 concave part(s) on the outline; the lesion fills 0.872 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, white.
+D: Diameter — bounding box 319.9 x 419.8 px (no ruler scale available)."
+ISIC_0000539.png,synthetic_ISIC_0000539.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 4 concave part(s) on the outline; the lesion fills 0.809 of its convex hull.
+C: Color — 4 color(s) detected: dark brown, light brown, white, orange.
+D: Diameter — bounding box 537.4 x 283.4 px (no ruler scale available)."
+ISIC_0000542.png,synthetic_ISIC_0000542.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 4 concave part(s) on the outline; the lesion fills 0.944 of its convex hull.
+C: Color — 4 color(s) detected: dark brown, light brown, white, orange.
+D: Diameter — bounding box 462.3 x 270.4 px (no ruler scale available)."
+ISIC_0000571.png,synthetic_ISIC_0000571.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 1 concave part(s) on the outline; the lesion fills 0.981 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, red.
+D: Diameter — bounding box 62.9 x 51.6 px (8.4 x 6.9 mm)."
+ISIC_0000572.png,synthetic_ISIC_0000572.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 0 concave part(s) on the outline; the lesion fills 0.982 of its convex hull.
+C: Color — 2 color(s) detected: light brown, red.
+D: Diameter — bounding box 87.5 x 51.5 px (no ruler scale available)."
+ISIC_0000600.png,synthetic_ISIC_0000600.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 0 concave part(s) on the outline; the lesion fills 0.981 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 77.2 x 43.6 px (no ruler scale available)."
+ISIC_0000612.png,synthetic_ISIC_0000612.png,"A: Asymmetry — empty lesion, no mole present.
+B: Border — empty lesion, no mole present.
+C: Color — empty lesion, no colors detected.
+D: Diameter — empty lesion, no measurable size."
+ISIC_0000616.png,synthetic_ISIC_0000616.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 11 concave part(s) on the outline; the lesion fills 0.711 of its convex hull.
+C: Color — 2 color(s) detected: blue, white.
+D: Diameter — bounding box 277.0 x 462.0 px (no ruler scale available)."
+ISIC_0000623.png,synthetic_ISIC_0000623.png,"A: Asymmetry — empty lesion, no mole present.
+B: Border — empty lesion, no mole present.
+C: Color — empty lesion, no colors detected.
+D: Diameter — empty lesion, no measurable size."
+ISIC_0000625.png,synthetic_ISIC_0000625.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 7 concave part(s) on the outline; the lesion fills 0.904 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, orange.
+D: Diameter — bounding box 30.7 x 20.1 px (0.5 x 0.4 mm)."
+ISIC_0000634.png,synthetic_ISIC_0000634.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 6 concave part(s) on the outline; the lesion fills 0.875 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 497.0 x 495.0 px (no ruler scale available)."
+ISIC_0000636.png,synthetic_ISIC_0000636.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 8 concave part(s) on the outline; the lesion fills 0.632 of its convex hull.
+C: Color — 3 color(s) detected: blue, light brown, white.
+D: Diameter — bounding box 128.2 x 227.3 px (no ruler scale available)."
+ISIC_0000650.png,synthetic_ISIC_0000650.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 2 concave part(s) on the outline; the lesion fills 0.973 of its convex hull.
+C: Color — 2 color(s) detected: dark brown, light brown.
+D: Diameter — bounding box 67.3 x 51.2 px (no ruler scale available)."
+ISIC_0000675.png,synthetic_ISIC_0000675.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 4 concave part(s) on the outline; the lesion fills 0.952 of its convex hull.
+C: Color — 1 color(s) detected: light brown.
+D: Diameter — bounding box 46.0 x 24.0 px (no ruler scale available)."
+ISIC_0000678.png,synthetic_ISIC_0000678.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 5 concave part(s) on the outline; the lesion fills 0.969 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 54.7 x 33.2 px (no ruler scale available)."
+ISIC_0000692.png,synthetic_ISIC_0000692.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 6 concave part(s) on the outline; the lesion fills 0.764 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 59.7 x 32.4 px (6.6 x 3.6 mm)."
+ISIC_0000722.png,synthetic_ISIC_0000722.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 5 concave part(s) on the outline; the lesion fills 0.611 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 486.8 x 320.9 px (no ruler scale available)."
+ISIC_0000753.png,synthetic_ISIC_0000753.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 3 concave part(s) on the outline; the lesion fills 0.970 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, red.
+D: Diameter — bounding box 64.2 x 37.2 px (1.3 x 0.7 mm)."
+ISIC_0000757.png,synthetic_ISIC_0000757.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 4 concave part(s) on the outline; the lesion fills 0.936 of its convex hull.
+C: Color — 1 color(s) detected: light brown.
+D: Diameter — bounding box 66.5 x 36.9 px (no ruler scale available)."
+ISIC_0000760.png,synthetic_ISIC_0000760.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 1 concave part(s) on the outline; the lesion fills 0.977 of its convex hull.
+C: Color — 2 color(s) detected: dark brown, light brown.
+D: Diameter — bounding box 61.0 x 49.9 px (no ruler scale available)."
+ISIC_0000795.png,synthetic_ISIC_0000795.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 9 concave part(s) on the outline; the lesion fills 0.867 of its convex hull.
+C: Color — 2 color(s) detected: blue, white.
+D: Diameter — bounding box 312.0 x 494.0 px (no ruler scale available)."
+ISIC_0000799.png,synthetic_ISIC_0000799.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 4 concave part(s) on the outline; the lesion fills 0.911 of its convex hull.
+C: Color — 2 color(s) detected: blue, white.
+D: Diameter — bounding box 497.0 x 497.0 px (no ruler scale available)."
+ISIC_0000812.png,synthetic_ISIC_0000812.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 3 concave part(s) on the outline; the lesion fills 0.600 of its convex hull.
+C: Color — 1 color(s) detected: light brown.
+D: Diameter — bounding box 3.8 x 7.2 px (0.3 x 0.6 mm)."
+ISIC_0000823.png,synthetic_ISIC_0000823.png,"A: Asymmetry — empty lesion, no mole present.
+B: Border — empty lesion, no mole present.
+C: Color — empty lesion, no colors detected.
+D: Diameter — empty lesion, no measurable size."
+ISIC_0000829.png,synthetic_ISIC_0000829.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 2 concave part(s) on the outline; the lesion fills 0.982 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 60.0 x 41.0 px (6.3 x 4.3 mm)."
+ISIC_0000904.png,synthetic_ISIC_0000904.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 6 concave part(s) on the outline; the lesion fills 0.934 of its convex hull.
+C: Color — 1 color(s) detected: white.
+D: Diameter — bounding box 359.7 x 500.1 px (no ruler scale available)."
+ISIC_0000923.png,synthetic_ISIC_0000923.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 2 concave part(s) on the outline; the lesion fills 0.953 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 29.5 x 70.1 px (no ruler scale available)."
+ISIC_0000929.png,synthetic_ISIC_0000929.png,"A: Asymmetry — empty lesion, no mole present.
+B: Border — empty lesion, no mole present.
+C: Color — empty lesion, no colors detected.
+D: Diameter — empty lesion, no measurable size."
+ISIC_0000969.png,synthetic_ISIC_0000969.png,"A: Asymmetry — empty lesion, no mole present.
+B: Border — empty lesion, no mole present.
+C: Color — empty lesion, no colors detected.
+D: Diameter — empty lesion, no measurable size."
+ISIC_0000983.png,synthetic_ISIC_0000983.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 3 concave part(s) on the outline; the lesion fills 0.968 of its convex hull.
+C: Color — 2 color(s) detected: dark brown, light brown.
+D: Diameter — bounding box 50.6 x 32.9 px (no ruler scale available)."
+ISIC_0000988.png,synthetic_ISIC_0000988.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 7 concave part(s) on the outline; the lesion fills 0.963 of its convex hull.
+C: Color — 1 color(s) detected: light brown.
+D: Diameter — bounding box 50.8 x 32.1 px (no ruler scale available)."
+ISIC_0000995.png,synthetic_ISIC_0000995.png,"A: Asymmetry — empty lesion, no mole present.
+B: Border — empty lesion, no mole present.
+C: Color — empty lesion, no colors detected.
+D: Diameter — empty lesion, no measurable size."
+ISIC_0001009.png,synthetic_ISIC_0001009.png,"A: Asymmetry — empty lesion, no mole present.
+B: Border — empty lesion, no mole present.
+C: Color — empty lesion, no colors detected.
+D: Diameter — empty lesion, no measurable size."
+ISIC_0001025.png,synthetic_ISIC_0001025.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 0 concave part(s) on the outline; the lesion fills 0.986 of its convex hull.
+C: Color — 4 color(s) detected: dark brown, light brown, red, orange.
+D: Diameter — bounding box 46.1 x 68.4 px (no ruler scale available)."
+ISIC_0001080.png,synthetic_ISIC_0001080.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 3 concave part(s) on the outline; the lesion fills 0.846 of its convex hull.
+C: Color — 1 color(s) detected: dark brown.
+D: Diameter — bounding box 15.0 x 8.6 px (1.7 x 1.0 mm)."
+ISIC_0001091.png,synthetic_ISIC_0001091.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 2 concave part(s) on the outline; the lesion fills 0.978 of its convex hull.
+C: Color — 2 color(s) detected: dark brown, light brown.
+D: Diameter — bounding box 61.0 x 40.3 px (no ruler scale available)."
+ISIC_0001093.png,synthetic_ISIC_0001093.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 3 concave part(s) on the outline; the lesion fills 0.979 of its convex hull.
+C: Color — 3 color(s) detected: dark brown, light brown, red.
+D: Diameter — bounding box 60.6 x 56.7 px (no ruler scale available)."
+ISIC_0001118.png,synthetic_ISIC_0001118.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 6 concave part(s) on the outline; the lesion fills 0.916 of its convex hull.
+C: Color — 6 color(s) detected: blue, dark brown, light brown, red, white, orange.
+D: Diameter — bounding box 358.4 x 451.3 px (27.6 x 34.7 mm)."
+ISIC_0001119.png,synthetic_ISIC_0001119.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 1 concave part(s) on the outline; the lesion fills 0.970 of its convex hull.
+C: Color — 4 color(s) detected: dark brown, light brown, red, orange.
+D: Diameter — bounding box 171.0 x 83.0 px (34.2 x 16.6 mm)."
+ISIC_0001152.png,synthetic_ISIC_0001152.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 5 concave part(s) on the outline; the lesion fills 0.835 of its convex hull.
+C: Color — 5 color(s) detected: blue, dark brown, light brown, red, white.
+D: Diameter — bounding box 511.8 x 321.2 px (no ruler scale available)."
+ISIC_0001167.png,synthetic_ISIC_0001167.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 3 concave part(s) on the outline; the lesion fills 0.975 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 70.9 x 43.1 px (no ruler scale available)."
+ISIC_0001168.png,synthetic_ISIC_0001168.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 1 concave part(s) on the outline; the lesion fills 0.977 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 73.0 x 49.0 px (8.1 x 5.4 mm)."
+ISIC_0001218.png,synthetic_ISIC_0001218.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 3 concave part(s) on the outline; the lesion fills 0.972 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 56.0 x 39.6 px (1.4 x 1.0 mm)."
+ISIC_0001220.png,synthetic_ISIC_0001220.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 3 concave part(s) on the outline; the lesion fills 0.966 of its convex hull.
+C: Color — 1 color(s) detected: light brown.
+D: Diameter — bounding box 68.9 x 43.7 px (no ruler scale available)."
+ISIC_0001227.png,synthetic_ISIC_0001227.png,"A: Asymmetry — empty lesion, no mole present.
+B: Border — empty lesion, no mole present.
+C: Color — empty lesion, no colors detected.
+D: Diameter — empty lesion, no measurable size."
+ISIC_0001243.png,synthetic_ISIC_0001243.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 0 concave part(s) on the outline; the lesion fills 0.986 of its convex hull.
+C: Color — 1 color(s) detected: light brown.
+D: Diameter — bounding box 67.0 x 57.0 px (no ruler scale available)."
+ISIC_0001264.png,synthetic_ISIC_0001264.png,"A: Asymmetry — empty lesion, no mole present.
+B: Border — empty lesion, no mole present.
+C: Color — empty lesion, no colors detected.
+D: Diameter — empty lesion, no measurable size."
+ISIC_0001269.png,synthetic_ISIC_0001269.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 10 concave part(s) on the outline; the lesion fills 0.839 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 51.5 x 31.6 px (6.6 x 4.1 mm)."
+ISIC_0001273.png,synthetic_ISIC_0001273.png,"A: Asymmetry — empty lesion, no mole present.
+B: Border — empty lesion, no mole present.
+C: Color — empty lesion, no colors detected.
+D: Diameter — empty lesion, no measurable size."
+ISIC_0001287.png,synthetic_ISIC_0001287.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 5 concave part(s) on the outline; the lesion fills 0.882 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 497.0 x 426.0 px (37.5 x 32.2 mm)."
+ISIC_0001294.png,synthetic_ISIC_0001294.png,"A: Asymmetry — the lesion is asymmetric in shape and symmetric in color distribution.
+B: Border — 6 concave part(s) on the outline; the lesion fills 0.861 of its convex hull.
+C: Color — 1 color(s) detected: light brown.
+D: Diameter — bounding box 55.2 x 46.2 px (no ruler scale available)."
+ISIC_0001317.png,synthetic_ISIC_0001317.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 1 concave part(s) on the outline; the lesion fills 0.973 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 96.4 x 41.3 px (5.8 x 2.5 mm)."
+ISIC_0001327.png,synthetic_ISIC_0001327.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 4 concave part(s) on the outline; the lesion fills 0.906 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 63.6 x 145.3 px (no ruler scale available)."
+ISIC_0001400.png,synthetic_ISIC_0001400.png,"A: Asymmetry — the lesion is asymmetric in shape and asymmetric in color distribution.
+B: Border — 11 concave part(s) on the outline; the lesion fills 0.665 of its convex hull.
+C: Color — 2 color(s) detected: blue, white.
+D: Diameter — bounding box 113.0 x 221.4 px (no ruler scale available)."
+ISIC_0001429.png,synthetic_ISIC_0001429.png,"A: Asymmetry — empty lesion, no mole present.
+B: Border — empty lesion, no mole present.
+C: Color — empty lesion, no colors detected.
+D: Diameter — empty lesion, no measurable size."
+ISIC_0001432.png,synthetic_ISIC_0001432.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 1 concave part(s) on the outline; the lesion fills 0.978 of its convex hull.
+C: Color — 1 color(s) detected: light brown.
+D: Diameter — bounding box 73.1 x 57.4 px (no ruler scale available)."
+ISIC_0001467.png,synthetic_ISIC_0001467.png,"A: Asymmetry — the lesion is symmetric in shape and symmetric in color distribution.
+B: Border — 3 concave part(s) on the outline; the lesion fills 0.975 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 70.9 x 43.1 px (no ruler scale available)."
+ISIC_0001468.png,synthetic_ISIC_0001468.png,"A: Asymmetry — the lesion is symmetric in shape and asymmetric in color distribution.
+B: Border — 3 concave part(s) on the outline; the lesion fills 0.974 of its convex hull.
+C: Color — 2 color(s) detected: light brown, white.
+D: Diameter — bounding box 69.0 x 44.0 px (7.7 x 4.9 mm)."
